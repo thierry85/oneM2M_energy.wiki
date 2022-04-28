@@ -1,0 +1,1 @@
+This project is dedicated to create code to stress IoT stack based on oneM2M standard. It has been done for the first version to measure energy consumption when oneM2M stack is deployed and used. Three IoT stacks has been tested: mobius, acme and OM2M.
